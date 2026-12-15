@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in the app does not work as the MVP says
+title: "fix: "
+labels: ["type:bug"]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1.
+        2.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Blocking (breaks an MVP flow)
+        - Major
+        - Minor
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Commit or branch where it happens

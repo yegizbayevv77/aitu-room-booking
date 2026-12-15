@@ -1,0 +1,14 @@
+{
+  "name": "aitu-room-booking",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Study room booking web app for AITU students",
+  "scripts": {
+    "start": "node src/server/app.js",
+    "test": "jest --passWithNoTests"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}

@@ -1,0 +1,8 @@
+# Replace the usernames with real GitHub usernames, then remove the # at the start of each line.
+# The owner of an area is asked for review automatically when a PR touches it.
+
+# /docs/        @member1-username
+# /src/client/  @member2-username
+# /src/server/  @member3-username
+# /.github/     @member4-username
+# /tests/       @member4-username

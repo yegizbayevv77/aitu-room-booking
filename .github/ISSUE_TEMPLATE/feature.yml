@@ -1,0 +1,46 @@
+name: Feature / Task
+description: A planned piece of work from the MVP or the setup backlog
+title: "feat: "
+body:
+  - type: input
+    id: mvp
+    attributes:
+      label: MVP ID
+      description: For example MVP-3, or "—" for setup and docs tasks
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What needs to be done and why
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Checkable conditions that make this Done
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - P1
+        - P2
+        - P3
+    validations:
+      required: true
+  - type: dropdown
+    id: clo
+    attributes:
+      label: CLO Tag
+      options:
+        - CLO1
+        - CLO3
+    validations:
+      required: true
