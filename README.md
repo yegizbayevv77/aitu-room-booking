@@ -31,7 +31,7 @@ A web app that lets AITU students see which study rooms are free and book a time
 
 ## Run Locally
 
-Requires Node.js 20 or newer.
+Requires Node.js 24 LTS or newer.
 
 ```bash
 npm install
