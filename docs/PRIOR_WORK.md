@@ -39,8 +39,8 @@ Or open the baseline commit on GitHub. It contains only documents, templates and
 | Risk | Impact | Mitigation |
 | --- | --- | --- |
 | Concurrency bug lets two students book the same slot | High | Unique constraint in SQLite + transaction; automated parallel-request test (issue #13) |
-| Team availability drops during exams and New Year holidays | Medium | WIP limit of 2 tasks per person; a backup owner for every area ([RACI.md](RACI.md)) |
-| Merge conflicts in parallel UI work | Medium | Small PRs (under 300 changed lines), one feature branch per issue, rebase before review |
-| Team is new to branch protection and CI | Medium | Setup guide in CONTRIBUTING.md; Member 4 owns CI, Member 3 owns repository rules |
+| Limited time during exams and New Year holidays | Medium | WIP limit of 2 tasks; Must items first; Should items stay in Backlog |
+| One developer is a single point of failure | Medium | All work lives in issues and branches with continuity notes ([RACI.md](RACI.md)), so it can be resumed or handed over |
+| Developer is new to branch protection and CI | Medium | Setup guide in CONTRIBUTING.md; CI configured in the baseline |
 | Email-only identification can be faked | Medium (demo only) | Documented as a known limitation; SSO planned for v2 |
 | Official room list is not available | Low | Seed data with 10 sample rooms; replaced after the facilities office confirms the list |

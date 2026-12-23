@@ -12,20 +12,20 @@ Fill the PR and merge commit columns when each PR is merged. Every merged PR mus
 | Scope: room filters | MVP-6 | #15 | `feat/15-room-filters` | | |
 | Scope: admin page | MVP-7 | #16 | `feat/16-admin-rooms` | | |
 | SC-1: Charter and MVP approval | — | #2, #3 | `docs/2-charter`, `docs/3-mvp` | | |
-| SC-6: governance | — | #5, #6 | `chore/5-branch-protection`, `ci/6-test-workflow` | | |
-| SC-7: baseline traceability | MVP-9 | #1, #4 | baseline commit, `docs/4-prior-work` | | |
+| SC-6: governance | — | #5, #6, #21 | repository settings; `docs/21-individual-project` | #22 | |
+| SC-7: baseline traceability | MVP-9 | #1, #4 | baseline commit, `docs/4-prior-work` | #19 | `904bacf` |
 | SC-3, SC-5: QA and usability | MVP-9 | #17 | `test/17-qa-walkthrough` | | |
 | Docs: README and demo | MVP-9 | #18 | `docs/18-readme-demo` | | |
 
 ## Governance Checklist (peer audit)
 
-- [ ] `main` is protected: PR required, 1 approval, `test` check required, no bypass for admins
+- [ ] `main` is protected: PR required, `test` check required, branch up to date, no bypass for admins
 - [ ] 0 direct pushes to `main` after the baseline commit: every other commit on `main` is a squash-merged PR
 - [ ] Every PR title contains an issue number and its body contains `Closes #N`
 - [ ] The PR template checklist is completed on every PR
 - [ ] WIP limits are set on In Progress and Review / QA, and no column is over its limit
 - [ ] CI is green on every merged PR
 - [ ] The manual QA checklist is run and passed before the demo
-- [ ] Contribution is balanced: every member has merged PRs and completed reviews
+- [ ] Every merged PR has the self-review checklist completed
 
 Peer audit score: ___ / 8 · Auditor: ______ · Date: ______
