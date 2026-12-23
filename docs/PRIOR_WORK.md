@@ -4,11 +4,11 @@ At kickoff the project has planning documents and an empty, configured repositor
 
 | Field | Value |
 | --- | --- |
-| Snapshot date | 2026-12-15 [update to the date of the baseline commit] |
-| Repository | https://github.com/[owner]/aitu-room-booking |
+| Snapshot date | 2026-12-15 |
+| Repository | https://github.com/yegizbayevv77/aitu-room-booking |
 | Branch | `main` |
-| Baseline commit | [7-character hash]: `chore: initial repository setup (#1)` |
-| Baseline tag | `v0.0-baseline` |
+| Baseline commit | [`86c53bf`](https://github.com/yegizbayevv77/aitu-room-booking/commit/86c53bfa617cb02518d698e34a03ae050e156617): `chore: initial repository setup (#1)` |
+| Baseline tag | [`v0.0-baseline`](https://github.com/yegizbayevv77/aitu-room-booking/releases/tag/v0.0-baseline) |
 
 > The baseline commit is the only commit pushed to `main` directly: it was made before branch protection was switched on (issue #5). The hash above is added afterwards through issue #4, because a commit cannot contain its own hash.
 
@@ -21,7 +21,7 @@ At kickoff the project has planning documents and an empty, configured repositor
 | Agreed MVP v0.1 | Draft | [MVP.md](MVP.md) |
 | Data model draft (Room, Booking, BlockedSlot) | Draft | [data-model-draft.md](data-model-draft.md) |
 | Tech stack decision: HTML/CSS/JavaScript frontend, Node.js + Express API, SQLite, Jest + Supertest, GitHub Actions | Done | [README.md](../README.md) |
-| PR template, issue templates, CODEOWNERS, CI workflow | Ready, not enforced | `.github/` |
+| PR template, issue templates, CODEOWNERS, CI workflow | Ready, not enforced (enforced from issue #5 on) | `.github/` |
 | Application code and UI | Not started | `src/` (placeholder folders only) |
 | User research: walkthroughs with 5 students | Planned | [research-notes.md](research-notes.md) (Sprint 1) |
 

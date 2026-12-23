@@ -4,7 +4,7 @@ A web app that lets AITU students see which study rooms are free and book a time
 
 - **Course outcomes:** CLO1 (Project Planning & Chartering), CLO3 (Collaboration, Tooling & Execution Governance)
 - **Competition track:** Track B: Engineering Governance & Zero-Defect Challenge
-- **Task board:** [AITU Room Booking Board](https://github.com/users/[owner]/projects/[number])
+- **Task board:** [AITU Room Booking Board](https://github.com/users/yegizbayevv77/projects/1)
 - **Status:** Baseline (`v0.0-baseline`): documents, templates and empty source folders only
 
 ## Documents
