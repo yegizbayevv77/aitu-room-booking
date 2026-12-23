@@ -13,7 +13,7 @@ Fill the PR and merge commit columns when each PR is merged. Every merged PR mus
 | Scope: admin page | MVP-7 | #16 | `feat/16-admin-rooms` | | |
 | SC-1: Charter and MVP approval | — | #2, #3 | `docs/2-charter`, `docs/3-mvp` | | |
 | SC-6: governance | — | #5, #6, #21 | repository settings; `docs/21-individual-project` | #22 | |
-| SC-7: baseline traceability | MVP-9 | #1, #4 | baseline commit, `docs/4-prior-work` | | |
+| SC-7: baseline traceability | MVP-9 | #1, #4 | baseline commit, `docs/4-prior-work` | #19 | `904bacf` |
 | SC-3, SC-5: QA and usability | MVP-9 | #17 | `test/17-qa-walkthrough` | | |
 | Docs: README and demo | MVP-9 | #18 | `docs/18-readme-demo` | | |
 
