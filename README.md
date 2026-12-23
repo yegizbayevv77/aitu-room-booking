@@ -41,13 +41,12 @@ npm start     # starts the server (available after issue #7)
 
 ## Team
 
-| Member | Role |
-| --- | --- |
-| Member 1 [Name] | Team Lead / Product |
-| Member 2 [Name] | Frontend Developer |
-| Member 3 [Name] | Backend & Repository Owner |
-| Member 4 [Name] | QA / DevOps & Docs |
+This is an individual project.
+
+| Developer | GitHub | Roles |
+| --- | --- | --- |
+| Shynbergen Yegizbayev | [@yegizbayevv77](https://github.com/yegizbayevv77) | Product owner, frontend, backend & repository, QA / DevOps |
 
 ## How We Work
 
-`main` is protected. Every change goes through an issue, a feature branch and a reviewed Pull Request with a green CI check. Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
+`main` is protected. Every change goes through an issue, a feature branch and a Pull Request with a green CI check and a completed self-review checklist. Details are in [CONTRIBUTING.md](CONTRIBUTING.md).

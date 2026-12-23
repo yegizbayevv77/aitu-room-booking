@@ -43,20 +43,21 @@ docs(charter): add success criteria table (#2)
 - Keep the PR under 300 changed lines.
 - Move the issue to **Review / QA**.
 
-## 5. Review and merge
+## 5. Self-review and merge
 
-- At least 1 approval from a member who is not the author.
+This is an individual project, so no approval is required. Instead, the author reviews the PR as a reviewer would:
+
 - The `test` CI check must be green and the branch up to date with `main`.
 - All review conversations resolved.
 - Merge with **Squash and merge**, then delete the branch.
 
-## Reviewer checklist
+## Self-review checklist (copy into the PR before merging)
 
 - [ ] The PR is linked to an issue and stays inside its scope
-- [ ] I checked out the branch and repeated the QA steps
+- [ ] I re-ran the QA steps on this branch after the last commit
 - [ ] Tests cover the change and pass
 - [ ] No secrets, no debug code, no unrelated files
 
-## Handoff rule
+## Continuity rule
 
-If you are blocked or unavailable for more than 24 hours, write a comment on the issue: current state, branch name, next step. Your backup (see [docs/RACI.md](docs/RACI.md)) takes the issue and continues the same branch.
+If work on an issue stops for more than 24 hours, write a comment on the issue: current state, branch name, next step. Anyone who continues the work (the developer later, or a new contributor) starts from that note and the same branch. See [docs/RACI.md](docs/RACI.md).

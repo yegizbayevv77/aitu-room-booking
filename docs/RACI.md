@@ -1,41 +1,39 @@
 # Individual Responsibilities: AITU Room Booking
 
-Each member owns one area, reviews the work of others and has a named backup, so no area depends on a single person.
+AITU Room Booking is an individual project. One developer owns every area; the instructor accepts the Charter and MVP, and a peer from another team audits governance.
 
 ## Roles and Ownership
 
-| Member | Role | Primary responsibility | Key artifacts / tasks | Backup for | CLO |
-| --- | --- | --- | --- | --- | --- |
-| Member 1 [Name] | Team Lead / Product | Charter, scope, MVP alignment, board grooming, timeline | CHARTER.md, MVP.md, sprint board, ticket acceptance (#2, #3) | Member 4 | CLO1, CLO3 |
-| Member 2 [Name] | Frontend Developer | All student-facing pages and UI states | Room list, availability grid, booking form, My bookings, filters (#8, #10, #12, #14, #15) | Member 3 | CLO3 |
-| Member 3 [Name] | Backend & Repository Owner | API, database, conflict logic, repository rules | Express API, SQLite schema, branch protection, PRIOR_WORK.md (#1, #4, #5, #7, #9, #11, #16) | Member 2 | CLO1, CLO3 |
-| Member 4 [Name] | QA / DevOps & Docs | CI, automated and manual testing, README, final evidence package | ci.yml, tests, QA_CHECKLIST.md, README.md, submission (#6, #13, #17, #18) | Member 1 | CLO1, CLO3 |
+| Person | Role | Responsibility | Key artifacts / tasks | CLO |
+| --- | --- | --- | --- | --- |
+| Shynbergen Yegizbayev (@yegizbayevv77) | Developer: product owner, frontend, backend & repository, QA / DevOps | Plans, builds, tests and documents the whole system; keeps the board and repository rules | CHARTER.md, MVP.md, PRIOR_WORK.md, all issues #1–#18, CI, QA checklist, submission | CLO1, CLO3 |
+| Course instructor | Product Owner / assessor | Accepts the Charter and MVP, reviews demos | Acceptance of issues #2 and #3 | CLO1 |
+| Peer from another team | Governance auditor | Checks the governance checklist in TRACEABILITY.md | Peer audit score | CLO3 |
 
 ## RACI Matrix
 
-R = Responsible (does the work), A = Accountable (approves, one per row), C = Consulted, I = Informed.
+R = Responsible (does the work), A = Accountable (approves), C = Consulted, I = Informed.
 
-| Activity | M1 | M2 | M3 | M4 |
-| --- | --- | --- | --- | --- |
-| Project Charter and scope | A, R | C | C | C |
-| Agreed MVP prioritization | A, R | C | C | C |
-| Prior-Work Snapshot | A | I | R | C |
-| Repository structure and branch protection | I | C | A, R | C |
-| CI pipeline and required checks | I | I | C | A, R |
-| Task board setup and backlog | A, R | C | C | C |
-| Frontend features (MVP-1, 2, 3, 5, 6 UI) | I | A, R | C | C |
-| Backend API and conflict logic (MVP-1–5, 7) | I | C | A, R | C |
-| Code review of Pull Requests | R | R | R | A |
-| Testing and QA checklist | I | C | C | A, R |
-| Usability walkthroughs with 5 students | A | C | I | R |
-| Final submission package and demo | A | C | C | R |
+| Activity | Developer | Instructor | Peer auditor |
+| --- | --- | --- | --- |
+| Project Charter and scope | R | A | I |
+| Agreed MVP prioritization | R | A | I |
+| Prior-Work Snapshot | A, R | I | C |
+| Repository structure and branch protection | A, R | I | C |
+| CI pipeline and required checks | A, R | I | C |
+| Task board setup and backlog | A, R | I | C |
+| Frontend and backend features (MVP-1–7) | A, R | I | — |
+| Pull Request self-review and merge | A, R | — | C |
+| Testing and QA checklist | A, R | I | C |
+| Usability walkthroughs with 5 students | A, R | I | — |
+| Final submission package and demo | R | A | — |
 
-## Governance Duties for Every Member
+## Working Rules
 
-- Merge at least 1 Pull Request linked to an issue, and review at least 2 PRs of other members.
-- Update your board cards daily and keep at most 2 tasks in In Progress.
-- Never push to `main` directly; every change goes through a branch and a PR.
+- Every change goes through an issue, a branch and a PR; nothing is pushed to `main` directly.
+- Before merging, the developer completes the self-review checklist in the PR and waits for a green `test` check.
+- At most 2 issues in In Progress; the board is updated daily.
 
 ## Continuity Rule
 
-If an owner is blocked or unavailable for more than 24 hours, they (or the Team Lead) write a handoff comment on the issue: current state, branch name, next step. The backup then takes the issue on the board as assignee. Because all work lives in issues and branches, the backup continues the same branch instead of starting a duplicate.
+If work on an issue stops for more than 24 hours, the developer writes a note on the issue: current state, branch name, next step. Because all work lives in issues and branches, it can be resumed later or handed to a new contributor without loss or duplicated work.

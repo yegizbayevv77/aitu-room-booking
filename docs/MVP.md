@@ -19,7 +19,7 @@ The MVP for Sprint 1 is 6 Must-Have items: a student can browse rooms, see free 
 
 ## Rationale for Deferred Features
 
-- **SSO login (MVP-10):** needs approval and access from the AITU IT department, which is outside the team's control in 2 weeks. In v1 the student is identified by an AITU email address; this limitation is documented.
+- **SSO login (MVP-10):** needs approval and access from the AITU IT department, which is outside the project's control in 2 weeks. In v1 the student is identified by an AITU email address; this limitation is documented.
 - **Reminders (MVP-11):** require a mail service or a Telegram bot and do not change the core booking flow.
 - **Timetable integration and QR check-in (MVP-12):** depend on official university data and hardware at the doors. In v1 the admin blocks class hours by hand.
 - **Mobile apps (MVP-12):** a responsive web page already works on phones, so native apps add cost without new value for the MVP.
@@ -28,4 +28,4 @@ Adding any of these to v1 would multiply integration points, break the 2-week ti
 
 ## Scope Change Rule
 
-A new feature request is written as an issue with the label `scope-change`. The Team Lead decides with the team whether it replaces an existing item; the trade-off is recorded in the issue before any work starts.
+A new feature request is written as an issue with the label `scope-change`. The developer decides, together with the instructor, whether it replaces an existing item; the trade-off is recorded in the issue before any work starts.

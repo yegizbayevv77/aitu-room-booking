@@ -23,4 +23,5 @@ Closes #
 - [ ] Tests added or updated; `npm test` passes locally
 - [ ] Changes stay inside the issue scope and under 300 lines
 - [ ] Docs updated if behaviour changed (README, docs/*.md)
+- [ ] Self-review done: QA steps re-run on this branch after the last commit
 - [ ] TRACEABILITY.md row will be filled after merge
